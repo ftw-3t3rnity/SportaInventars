@@ -4,7 +4,7 @@ public class Main {
 	public static void main(String[] args) {
 	String izvelne;
 	
-	String[] darbibuSaraksts = {"Noma", "Apskatit nomu", "Apskatit inventara pieejams",
+	String[] darbibuSaraksts = {"Noformēt nomu", "Apskatit nomu", "Apskatit inventara pieejams",
 			"Aprekiņat cenu","Saglabat faila","Nolasit no faia", "Aizvērt"};
 	
 	do {
@@ -16,38 +16,30 @@ public class Main {
             izvelne = "Aizvērt";
 	
         switch (izvelne) {
-        case "Noma":
+        case "Noformēt nomu":
+        	Metodes.Nomas();
         	break;
         	
         case "Apskatit nomu":
+        	Metodes.apskatitNomu();
         	break;
         	
         case "Apskatit inventara pieejams":
+        	Metodes.apskatitInventru();
         	break;
         	
         case "Aprekiņat cenu":
+        	Metodes.aprekinetCenu();
         	break;
         	
         case "Saglabat faila":
+        	Metodes.saglabatfaila();
         	break;
-        	
+
         case "Nolasit no faia":
+        	Metodes.nolasitNoFaila();
         	break;
         }
 	 } while (!izvelne.equals("Aizvērt"));
-	//String[] opcijas = (String) JOptionPane.showInputDialog(null, "Sporta inventars noma sistema",
-	//"Izvēlies darbību", "Viedtālrunis", JOptionPane.QUESTION_MESSAGE,
-	//null, darbibas, darbibas[0]);
-
-
-
-
-
-
-
-
-//{"Izvēlies darbību", "Inventaras veidi","Nosaukums","Skaitu","Nomas ilgums"};
-
-//if(opcijas == null) break;
-}
+   }
 }
