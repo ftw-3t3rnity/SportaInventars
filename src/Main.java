@@ -1,21 +1,24 @@
+import java.io.File;
+
 import javax.swing.JOptionPane;
 
 public class Main {
 	public static void main(String[] args) {
-	String izvelne;
+	String izvele, failaNosaukums = System.getProperty("user.home") + File.separator
+			+ "Desktop" + File.separator + "nomas.txt";
 	
 	String[] darbibuSaraksts = {"Noformēt nomu", "Apskatit nomu", "Apskatit inventara pieejams",
 			"Aprekiņat cenu","Saglabat faila","Nolasit no faia", "Aizvērt"};
 	
 	do {
-        izvelne = (String) JOptionPane.showInputDialog(null, "Izvēlies darbību",
+        izvele = (String) JOptionPane.showInputDialog(null, "Izvēlies darbību",
                 "Darbību izvēle", JOptionPane.QUESTION_MESSAGE,
                 null, darbibuSaraksts, darbibuSaraksts[0]);
         
-        if (izvelne == null)
-            izvelne = "Aizvērt";
+        if (izvele == null)
+            izvele = "Aizvērt";
 	
-        switch (izvelne) {
+        switch (izvele) {
         case "Noformēt nomu":
         	Metodes.Nomas();
         	break;
@@ -33,13 +36,13 @@ public class Main {
         	break;
         	
         case "Saglabat faila":
-        	Metodes.saglabatfaila();
+        	Metodes.saglabat(failaNosaukums);
         	break;
 
         case "Nolasit no faia":
-        	Metodes.nolasitNoFaila();
+        	Metodes.nolasit(failaNosaukums);
         	break;
         }
-	 } while (!izvelne.equals("Aizvērt"));
+	 } while (!izvele.equals("Aizvērt"));
    }
 }
