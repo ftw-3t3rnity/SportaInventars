@@ -2,7 +2,7 @@
 
 Projekts ļauj lietotājam izdarit savu sporta inventaru
 
-![Inventara attels](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLPZkIP2HBi2eJuXeWh5JQ6Fr4emZg5wcMWDLOQfvtKmwnXycQC_3Kqys&s=10)
+![Inventara attels](https://www.morex.lv/uploads/shop/categories/FQuerZv1nmZmwNVxdffD.jpg)
 
 ### **Darāmo darbu saraksts**
 - [x] Uzsakta lokala projekta versionesana
