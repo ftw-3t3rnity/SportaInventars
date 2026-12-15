@@ -20,7 +20,7 @@ public class Main {
 	
         switch (izvele) {
         case "Noformēt nomu":
-        	Metodes.Nomas();
+        	Metodes.NomasNof();
         	break;
         	
         case "Apskatit nomu":
@@ -28,11 +28,11 @@ public class Main {
         	break;
         	
         case "Apskatit inventara pieejams":
-        	Metodes.apskatitInventru();
+        	Metodes.apskatitInventaru();
         	break;
         	
         case "Aprekiņat cenu":
-        	Metodes.aprekinetCenu();
+        	Metodes.aprekinatCenu();
         	break;
         	
         case "Saglabat faila":

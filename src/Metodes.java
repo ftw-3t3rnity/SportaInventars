@@ -3,24 +3,39 @@ import java.io.FileReader;
 import java.io.FileWriter;
 import java.io.IOException;
 import java.io.PrintWriter;
-
 import javax.swing.JOptionPane;
 
 
 public class Metodes {
 
-	public static void Nomas(){
+	public static void NomasNof(){
+		String klientaVards, klientaNumurs, nomasDatums, izvelies, skaits;
+		klientaVards=JOptionPane.showInputDialog(null, "Kliena vards",
+				"Vārda ievade", JOptionPane.QUESTION_MESSAGE);
 		
+		
+		klientaNumurs=JOptionPane.showInputDialog(null, "Kliena numurs",
+				"Tālruņa ievade", JOptionPane.QUESTION_MESSAGE);
+		
+		nomasDatums=JOptionPane.showInputDialog(null, "Sākuma datums",
+				"Datumu ievade", JOptionPane.QUESTION_MESSAGE);
+		
+		izvelies=JOptionPane.showInputDialog(null, "Izvelies sporta inventāru veidu",
+				"Inventāra veidi", JOptionPane.QUESTION_MESSAGE);
+		
+		skaits=JOptionPane.showInputDialog(null, "Izvelies sporta inventāru veidu",
+				"Inventāra veidi", JOptionPane.QUESTION_MESSAGE);
 	}
 	
 	public static void apskatitNomu() {
+		//return NomasNof;
+	}
+	
+	public static void apskatitInventaru() {
 		
 	}
 	
-	public static void apskatitInventru() {
-		
-	}
-	public static void aprekinetCenu() {
+	public static void aprekinatCenu() {
 		
 	}
 	
